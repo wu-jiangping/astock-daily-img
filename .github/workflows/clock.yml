@@ -1,0 +1,10 @@
+name: A股日报 云端闹钟探针
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "clock fired" && date -u
